@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /data.json
+Disallow: /assets/js/admin/
+
+Sitemap: https://venance10.github.io/venanceportfolio/sitemap.xml
