@@ -1,0 +1,93 @@
+{
+  "_v": 2,
+  "_updated": "2026-07-09T10:00:00.000Z",
+  "_activity": [],
+
+  "infos": {
+    "nom": "Venance Arnolde Yéminvènon Houndété",
+    "titre": "Expert en Cybersécurité",
+    "loc": "Abomey-Calavi, Bénin · Travail à distance possible",
+    "avail": "Freelance · Stage académique · Missions GRC & Pentest",
+    "spec": "Gouvernance SI · Audit & Pentest Web · Conformité ISO 27001",
+    "langs": "Français (courant) · Anglais (intermédiaire B1)",
+    "hero": "J'aide les organisations à sécuriser leurs systèmes informatiques : audit GRC documentaire, tests d'intrusion web black-box, rédaction de politiques de sécurité — avec des livrables concrets et professionnels.",
+    "about": "Je suis Venance Arnolde Yéminvènon Houndété, étudiant en Licence 3 Sécurité Informatique à l'IFRI (Université d'Abomey-Calavi, Bénin), aspirant RSSI.\n\nJ'ai une expérience pratique en audit GRC et en tests d'intrusion web black-box réels. J'ai conduit des audits pour l'Université d'Abomey-Calavi (PSSI-UAC v2.0, 60 000 utilisateurs) et pour GRAFNET Consulting — où j'ai identifié des vulnérabilités critiques sur des plateformes e-commerce en production.\n\nDisponible pour des missions freelance ou un stage académique en cybersécurité offensive et défensive, gestion des risques et conformité.",
+    "s1n": "18+",
+    "s1l": "Vulnérabilités identifiées lors d'audits web réels",
+    "cvUrl": "cv.pdf",
+    "photo": ""
+  },
+
+  "services": [
+    {"id":"svc-1","ico":"⚔️","nom":"Pentest Web (Black-box)","desc":"Test d'intrusion boîte noire sur vos applications web : reconnaissance, énumération, tests OWASP Top 10 & API Security Top 10, rapport détaillé avec plan de remédiation priorisé.","nome":"Web Penetration Testing (Black-box)","desce":"Black-box intrusion testing: reconnaissance, enumeration, OWASP Top 10 & API Security Top 10, detailed report with prioritized remediation plan."},
+    {"id":"svc-2","ico":"🔍","nom":"Audit de Sécurité & GRC","desc":"Analyse des écarts sur vos procédures et politiques de sécurité : ISO 27001:2022, ISO 20000-1, ITIL 4, COBIT 2019, PSSIE Bénin. Rapport d'écarts et recommandations correctives.","nome":"Security Audit & GRC","desce":"Gap analysis on your security procedures: ISO 27001:2022, ISO 20000-1, ITIL 4, COBIT 2019, PSSIE Benin. Gaps report and corrective recommendations."},
+    {"id":"svc-3","ico":"📋","nom":"Politique de Sécurité (PSSI)","desc":"Rédaction du document officiel de gouvernance SI : règles de sécurité, matrice RACI, KPI, registre des traitements. Conforme RGPD / Code du Numérique du Bénin.","nome":"Security Policy (ISSP)","desce":"Drafting your IS governance document: security rules, RACI matrix, KPIs, processing register. GDPR / Benin Digital Code compliant."},
+    {"id":"svc-4","ico":"📊","nom":"Conformité ISO 27001 & RGPD","desc":"Comparaison de votre situation aux exigences ISO 27001:2022, analyse RGPD / Code du Numérique du Bénin, feuille de route de mise en conformité.","nome":"ISO 27001 & GDPR Compliance","desce":"Comparison against ISO 27001:2022, GDPR / Benin Digital Code analysis, and compliance roadmap."},
+    {"id":"svc-5","ico":"🗺️","nom":"Cartographie & Analyse de risques","desc":"Cartographie complète de votre infrastructure : actifs, données sensibles, points vulnérables. Analyse de risques et matrice de criticité.","nome":"Risk Mapping & Analysis","desce":"Complete infrastructure mapping: assets, sensitive data, vulnerable points. Risk analysis and criticality matrix."},
+    {"id":"svc-6","ico":"🎓","nom":"Formation de vos équipes","desc":"Sessions pratiques pour que vos collaborateurs comprennent les risques cyber, les bonnes pratiques et les procédures de réponse aux incidents.","nome":"Team Training","desce":"Practical sessions so your staff understand cyber risks, best practices and incident response procedures."}
+  ],
+
+  "projects": [
+    {"id":"prj-1","tit":"Audit GRC Documentaire — 27 Procédures SI","tite":"GRC Documentary Audit — 27 IS Procedures","org":"GRAFNET Consulting","date":"Depuis juin 2026","badge":"GRC · Stage","badgeStyle":"","bul":["Analyse de conformité de 27 procédures croisant ISO/IEC 27001:2022, ISO/IEC 20000-1:2018, ISO/IEC 27035, ITIL 4 et COBIT 2019","Identification des écarts, lacunes documentaires et risques de non-conformité ; recommandations correctives","Vérification des rôles (matrice RACI), contrôles internes, KPI et mécanismes de traçabilité","Production de registres d'écarts et rapports de conformité pour certification ISO 27001 / ISO 20000","Intervention de récupération d'urgence : VPS Ubuntu 24.04 (Odoo 18, Nginx, PostgreSQL, MariaDB, Docker)"],"bule":["Compliance analysis of 27 procedures covering ISO/IEC 27001:2022, ISO/IEC 20000-1:2018, ISO/IEC 27035, ITIL 4 and COBIT 2019","Gaps, documentary shortcomings and non-compliance risks identified; corrective recommendations","RACI matrix, internal controls, KPIs and traceability verification","Gap registers and compliance reports for ISO 27001 / ISO 20000 certification","Emergency recovery: Ubuntu 24.04 VPS (Odoo 18, Nginx, PostgreSQL, MariaDB, Docker)"],"tags":["ISO 27001:2022","ISO 20000-1","ITIL 4","COBIT 2019","PSSIE","RACI"],"featured":true},
+    {"id":"prj-2","tit":"Pentest Web Black-box — asofind.com","tite":"Black-box Web Pentest — asofind.com","org":"GRAFNET Consulting — Mission cliente","date":"23 juin 2026","badge":"Pentest Web","badgeStyle":"pentest","bul":["Test d'intrusion boîte noire : plateforme e-commerce Next.js / Node.js / MongoDB","⚠ CRITIQUE : Exposition de données personnelles (email, téléphone) de 9 comptes via API publique non protégée — violation RGPD / Code du Numérique","5 failles supplémentaires : absence de CSP, fuite Sentry DSN & hash Git, absence de rate limiting","Total : 6 vulnérabilités dont 1 critique — rapport de remédiation priorisé livré"],"bule":["Black-box intrusion test: Next.js / Node.js / MongoDB e-commerce platform","⚠ CRITICAL: Personal data exposure (email, phone) of 9 accounts via unprotected public API — GDPR violation","5 additional vulnerabilities: missing CSP, Sentry DSN & Git hash leakage, no rate limiting","Total: 6 vulnerabilities including 1 critical — prioritized remediation report delivered"],"tags":["OWASP Top 10","API Security","RGPD","nmap","nikto","sqlmap","whatweb","curl"],"featured":true},
+    {"id":"prj-3","tit":"Pentest Web Black-box — giftyzi.com","tite":"Black-box Web Pentest — giftyzi.com","org":"GRAFNET Consulting — Mission cliente","date":"17–20 juin 2026","badge":"Pentest Web","badgeStyle":"pentest","bul":["Audit de sécurité : infrastructure Django / Next.js / PostgreSQL / Redis","⚠ CRITIQUE : Mode DEBUG actif en production — exposition de l'infrastructure interne et 3 sous-domaines Grafnet","⚠ CRITIQUE : Collecte massive de données personnelles sans politique de confidentialité — non-conformité RGPD","⚠ CRITIQUE : Sous-domaines exposés et misconfiguration TLS","Total : 12 vulnérabilités dont 3 critiques — recommandations headers & durcissement TLS"],"bule":["Security audit: Django / Next.js / PostgreSQL / Redis infrastructure","⚠ CRITICAL: DEBUG mode active in production — internal infrastructure and 3 Grafnet subdomains exposed","⚠ CRITICAL: Mass personal data collection without privacy policy — GDPR non-compliance","⚠ CRITICAL: Exposed subdomains and TLS misconfiguration","Total: 12 vulnerabilities including 3 critical — security headers and TLS hardening recommendations"],"tags":["OWASP Top 10","DEBUG","RGPD","Nmap","OWASP ZAP","curl","DevTools"],"featured":true},
+    {"id":"prj-4","tit":"Audit SI — Université d'Abomey-Calavi","tite":"IS Security Audit — UAC","org":"SPTIC — Université d'Abomey-Calavi","date":"2025–2026","badge":"Audit Réel","badgeStyle":"","bul":["Audit complet : 33 points de contrôle (PSSIE, ISO 27001:2022, Code du Numérique)","27 questions de diagnostic (7 domaines) via Google Forms / Apps Script","12 points critiques dont non-conformité Code du Numérique (données de santé et financières)","Analyse et documentation d'un incident réel (ransomware) : rapport et recommandations"],"bule":["Full IS audit: 33 control points (PSSIE, ISO 27001:2022, Digital Code)","27 diagnostic questions (7 domains) via Google Forms / Apps Script","12 critical points including Digital Code non-compliance (health and financial data)","Real incident analysis (ransomware): report and recommendations"],"tags":["ISO 27001","PSSIE","Code du Numérique","Audit","Gap Analysis"],"featured":false},
+    {"id":"prj-5","tit":"PSSI-UAC v2.0 — Première politique de sécurité officielle","tite":"ISSP-UAC v2.0 — First Official Security Policy","org":"SPTIC — Université d'Abomey-Calavi","date":"2025–2026","badge":"Historique","badgeStyle":"","bul":["Premier document de gouvernance SI de l'UAC — une première au Bénin","13 sections, 50+ règles de sécurité codées, validé par le Chef du SPTIC","Feuille de route en 4 phases sur 18–24 mois pour un SI de 60 000 utilisateurs","Conforme PSSIE Bénin, ISO 27001:2022 et Code du Numérique"],"bule":["First official IS governance document of UAC — a first in Benin","13 sections, 50+ coded security rules, validated by the SPTIC Head","4-phase roadmap over 18–24 months for a 60,000-user IS","Compliant with PSSIE Benin, ISO 27001:2022 and Digital Code"],"tags":["PSSI","ISO 27001","Gouvernance","PSSIE Bénin","60 000 utilisateurs"],"featured":false},
+    {"id":"prj-6","tit":"Plateforme IA Sécurisée — Hackathon AI4BMI","tite":"Secure AI Platform — AI4BMI Hackathon","org":"IFRI / UAC","date":"Fév. 2026","badge":"Hackathon","badgeStyle":"hack","bul":["Plateforme IA sécurisée : chiffrement AES-256-GCM, MFA, anti-brute force, JWT","Documentation technique complète et rapport de sécurité remis au jury","Conforme aux recommandations NIST sur les mots de passe"],"bule":["Secure AI platform: AES-256-GCM encryption, MFA, anti-brute force, JWT","Full technical documentation and security report submitted to jury","NIST password compliance"],"tags":["Python","Flask","AES-256-GCM","MFA","JWT","NIST"],"featured":false},
+    {"id":"prj-7","tit":"Hackathon NetBlue — Lutte contre la cybercriminalité","tite":"NetBlue Hackathon — Fighting Cybercrime","org":"IFRI / UAC","date":"2023–2024","badge":"Hackathon","badgeStyle":"hack","bul":["Collecte de preuves numériques et analyse de sources ouvertes (OSINT)","Surveillance d'attaques ciblant des systèmes industriels","Plateformes SIEM professionnelles (ArcSight, QRadar)"],"bule":["Digital evidence collection and open-source analysis (OSINT)","Monitoring attacks targeting industrial systems","Professional SIEM platforms (ArcSight, QRadar)"],"tags":["OSINT","SIEM","ArcSight","QRadar","Cybercriminalité"],"featured":false}
+  ],
+
+  "skills": [
+    {"id":"sk-1","n":"Pentest Web Black-box","c":"Sécurité Offensive","l":78},
+    {"id":"sk-2","n":"OWASP Top 10 / API Security","c":"Sécurité Offensive","l":82},
+    {"id":"sk-3","n":"Reconnaissance & Énumération","c":"Sécurité Offensive","l":75},
+    {"id":"sk-4","n":"Burp Suite","c":"Sécurité Offensive","l":72},
+    {"id":"sk-5","n":"OWASP ZAP / Nikto","c":"Sécurité Offensive","l":75},
+    {"id":"sk-6","n":"SQLMap / WhatWeb / Nmap","c":"Sécurité Offensive","l":78},
+    {"id":"sk-7","n":"ISO 27001:2022","c":"Gouvernance & Conformité","l":85},
+    {"id":"sk-8","n":"ISO 20000-1 / ISO 27035","c":"Gouvernance & Conformité","l":80},
+    {"id":"sk-9","n":"ITIL 4 / COBIT 2019","c":"Gouvernance & Conformité","l":78},
+    {"id":"sk-10","n":"PSSIE Bénin / Code Numérique","c":"Gouvernance & Conformité","l":88},
+    {"id":"sk-11","n":"Rédaction PSSI & RACI","c":"Gouvernance & Conformité","l":85},
+    {"id":"sk-12","n":"Gap Analysis / Audit","c":"Gouvernance & Conformité","l":82},
+    {"id":"sk-13","n":"Analyse réseau (Wireshark)","c":"Cybersécurité Défensive","l":80},
+    {"id":"sk-14","n":"Chiffrement AES-256-GCM/JWT","c":"Cybersécurité Défensive","l":78},
+    {"id":"sk-15","n":"Kali Linux","c":"Cybersécurité Défensive","l":78},
+    {"id":"sk-16","n":"Analyse incidents / SIEM","c":"Cybersécurité Défensive","l":65},
+    {"id":"sk-17","n":"Python / Flask","c":"Développement","l":75},
+    {"id":"sk-18","n":"HTML/CSS/JavaScript","c":"Développement","l":72},
+    {"id":"sk-19","n":"Git / GitHub","c":"Développement","l":72},
+    {"id":"sk-20","n":"Bash / Linux","c":"Développement","l":62}
+  ],
+
+  "tools": ["Burp Suite","OWASP ZAP","Nmap","Nikto","SQLMap","WhatWeb","Kali Linux","Aircrack-ng","Wireshark","ArcSight","QRadar","Netdata","Python","Flask","Git","JWT","AES-256","bcrypt","curl","OSINT Framework"],
+  "toolsOffensive": ["Burp Suite","OWASP ZAP","Nmap","Nikto","SQLMap","WhatWeb","Kali Linux","Aircrack-ng"],
+
+  "experience": [
+    {"id":"exp-1","poste":"Stagiaire GRC & Cybersécurité","org":"GRAFNET Consulting","lieu":"Cotonou, Bénin","date":"Juin 2026 – présent","type":"stage","desc":"Audit GRC de 27 procédures SI, tests d'intrusion web black-box sur des clients e-commerce, rédaction de rapports de remédiation et intervention d'urgence sur infrastructure VPS.","descEn":"GRC audit of 27 IS procedures, black-box web penetration tests on e-commerce clients, remediation report writing and emergency VPS infrastructure intervention.","tags":["GRC","Pentest","ISO 27001","RGPD"]},
+    {"id":"exp-2","poste":"Auditeur SI — PSSI-UAC v2.0","org":"SPTIC – Université d'Abomey-Calavi","lieu":"Abomey-Calavi, Bénin","date":"2025 – 2026","type":"academique","desc":"Conception et déploiement de la première politique de sécurité officielle de l'UAC (60 000 utilisateurs). Audit SI complet sur 33 points de contrôle.","descEn":"Design and deployment of UAC's first official security policy (60,000 users). Full IS audit on 33 control points.","tags":["PSSI","Audit","ISO 27001","PSSIE"]}
+  ],
+
+  "edu": [
+    {"id":"edu-1","n":"Licence 3 – Sécurité Informatique (en cours)","o":"IFRI – Université d'Abomey-Calavi, Bénin","d":"2023 – présent","desc":"Spécialisation en cybersécurité : sécurité offensive, défensive, gouvernance SI, cryptographie, réseaux."},
+    {"id":"edu-2","n":"Baccalauréat Série D – Mention Bien","o":"Bénin","d":"2023","desc":"Sciences de la Vie et de la Terre, Mention Bien."}
+  ],
+
+  "certs": [
+    {"id":"cert-1","n":"Introduction to Cyber Security","o":"Cisco Networking Academy","d":"2025","desc":"Fondamentaux de la cybersécurité : menaces, vulnérabilités, défenses.","lien":"","logo":"","pdf":"","statut":"obtenu"},
+    {"id":"cert-2","n":"Internship GRC / Audit SSI","o":"GRAFNET Consulting","d":"2026","desc":"Attestation de stage en Gouvernance, Risque et Conformité, et Audit de Sécurité des Systèmes d'Information.","lien":"","logo":"","pdf":"","statut":"obtenu"}
+  ],
+
+  "knowledge": [],
+
+  "gallery": [],
+
+  "articles": [],
+
+  "contacts": [
+    {"id":"ct-1","type":"email","lbl":"vhoundete@gmail.com","lnk":"mailto:vhoundete@gmail.com"},
+    {"id":"ct-2","type":"whatsapp","lbl":"+229 01 69 95 94 07","lnk":"https://wa.me/22901699559407"},
+    {"id":"ct-3","type":"linkedin","lbl":"linkedin.com/in/venancehoundete","lnk":"https://linkedin.com/in/venancehoundete"},
+    {"id":"ct-4","type":"github","lbl":"github.com/venance10","lnk":"https://github.com/venance10"}
+  ]
+}

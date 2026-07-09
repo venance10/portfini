@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 - Page non trouvée | Venance Houndété</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+
+  <style>
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+      padding: var(--space-8);
+      background: var(--navy);
+    }
+    .error-code {
+      font-family: var(--f-head);
+      font-size: 120px;
+      font-weight: 900;
+      color: var(--gold);
+      line-height: 1;
+      margin-bottom: var(--space-4);
+    }
+    .error-msg {
+      font-size: var(--text-xl);
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: var(--space-3);
+    }
+    .error-desc {
+      font-size: var(--text-md);
+      color: var(--gray);
+      margin-bottom: var(--space-8);
+      max-width: 400px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <div class="error-code">404</div>
+    <div class="error-msg">Signal perdu.</div>
+    <p class="error-desc">La ressource que vous tentez d'atteindre n'existe pas ou a été déplacée dans les archives.</p>
+    <a href="index.html" class="btn btn-gold">
+      ← Retourner à la base
+    </a>
+  </div>
+</body>
+</html>
